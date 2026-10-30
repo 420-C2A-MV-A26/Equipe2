@@ -22,6 +22,7 @@ Un site qui présente la troupe de théâtre et qui vend des billets.
 ## 🚀 À propos du projet
 
 Faire connaitre la troupe de théâtre de Marie-Victorin,l’histoire de la troupe de théâtre, et ses membres. Aussi, augmenter les ventes de billets et la publicité du groupe.  
+
 ---
 
 ## ✨ Fonctionnalités
