@@ -1,6 +1,7 @@
-# Equipe2
+# Equipe2 - L'entracte
 > Brève description de votre projet en une ou deux phrases (ex: Une application web de gestion de tâches collaborative construite avec React et Node.js).
-
+Un site qui présente la troupe de théâtre et qui vend des billets.
+> 
 ![Aperçu du projet](./images/screenshot.png)
 
 ---
@@ -20,8 +21,7 @@
 
 ## 🚀 À propos du projet
 
-Expliquez ici l'objectif de votre projet, le problème qu'il résout et ce qui vous a motivé à le créer.
-
+Faire connaitre la troupe de théâtre de Marie-Victorin,l’histoire de la troupe de théâtre, et ses membres. Aussi, augmenter les ventes de billets et la publicité du groupe.  
 ---
 
 ## ✨ Fonctionnalités
