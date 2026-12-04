@@ -48,6 +48,12 @@ Mor Sara Prompts = Creer un site html a partir de ma maquette figma joint en mcp
 ****Dispose d’un menu contextuel
 Base toi sur les captures d'écrans.  il manque le premier texte. ajoute le comme dans les captures décran 
 
+Charlie Gervais Prompts=
+1-Creer un site html a partir de ma maquette figma joint en mcp. Fait juste la page Membre. Creer un fichier css qui respecte les poilice, la couleur et les emplacements. Les images sont dans le dossier image.
+2-il n'y a pas de page membre fait juste une page billet et ou on es situé
+3-dans le header il faut garder toute les noms des pages meme si elle ne sont pas présentes
+ 
+
 
 ## 💡 Utilisation
 
