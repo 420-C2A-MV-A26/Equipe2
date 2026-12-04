@@ -21,7 +21,7 @@ Un site qui présente la troupe de théâtre et qui vend des billets.
 
 ## 🚀 À propos du projet
 
-Faire connaitre la troupe de théâtre de Marie-Victorin,l’histoire de la troupe de théâtre, et ses membres. Aussi, augmenter les ventes de billets et la publicité du groupe.  
+Faire connaitre la troupe de théâtre de Marie-Victorin, l’histoire de la troupe de théâtre, et ses membres. Aussi, augmenter les ventes de billets et la publicité du groupe.  
 
 ---
 
@@ -38,10 +38,7 @@ On a utilisé Figma ,VScode et GitHub.
 ---
 
 ## ⚙️ Figma
-Design
-Couleurs
-Font
-
+Pour le design, on s’est basé sur les couleurs déjà utilisées de la troupe de théâtre (sur leur compte Instagram). Donc, on est parties sur du vert et du noir. On voulait garder l’effet théâtral, ce qui explique notre page d’accueil. Aussi, on voulait garder l’esprit « fun » et créatif de la troupe. De ce fait, notre site représente bien l’image de cette troupe et l’on espère que ça donnera aux gens qui lisent notre site d’aller voir leurs spectacles.
 
 ## 📦 IA
 
@@ -55,6 +52,7 @@ Font
 ---
 
 ## 🤝 Contributeurs
+Fait par: charlie Gervais, Sara Mor et Magalie Villeneuve
 
 
 
