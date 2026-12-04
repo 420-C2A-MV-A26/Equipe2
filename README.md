@@ -26,11 +26,13 @@ Faire connaitre la troupe de théâtre de Marie-Victorin,l’histoire de la trou
 ---
 
 ## ✨ Fonctionnalités
+Sur le site, on peut voir les spectacles à venir de la troupe de théâtre. On peut aussi, voir les membres de la troupe, on peut voir où sont situés les spectacles et un endroit pour contacter la troupe de théâtre si vous voulez une information précise ou des questionnements.
 
 
 ---
 
 ## 🛠️ Technologies utilisées
+On a utilisé Figma ,VScode et GitHub. 
 
 
 ---
@@ -47,7 +49,7 @@ Font
 
 ## 💡 Utilisation
 
-1. Ouvrez votre navigateur à l'adresse : 
+1. Ouvrez votre navigateur à l’adresse : 
 2. Connectez-vous avec les identifiants de test ou créez un nouveau compte.
 
 ---
