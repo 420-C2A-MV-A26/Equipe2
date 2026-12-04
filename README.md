@@ -44,7 +44,9 @@ Couleur de fond: 006c5sc
 Couleur contrastante :5f91a
 
 ## 📦 IA
-
+Mor Sara Prompts = Creer un site html a partir de ma maquette figma joint en mcp. Fait juste la page Membre. Creer un fichier css qui respecte les poilice, la couleur et les emplacements. Les images sont dans le dossier image.
+****Dispose d’un menu contextuel
+Base toi sur les captures d'écrans.  il manque le premier texte. ajoute le comme dans les captures décran 
 
 
 ## 💡 Utilisation
