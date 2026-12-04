@@ -52,7 +52,14 @@ Charlie Gervais Prompts=
 1-Creer un site html a partir de ma maquette figma joint en mcp. Fait juste la page Membre. Creer un fichier css qui respecte les poilice, la couleur et les emplacements. Les images sont dans le dossier image.
 2-il n'y a pas de page membre fait juste une page billet et ou on es situé
 3-dans le header il faut garder toute les noms des pages meme si elle ne sont pas présentes
- 
+
+ Magalie Villeneuve Prompt: 
+ 1. Créer un site html à partir de ma maquette figma joint en mcp. Fais juste la page Membre. Créer un fichier css qui respecte les polices, la couleur et les emplacements. Les images sont dans le dossier image.
+ 2. Fait en sorte que les éléments s'ajustent à tout type de grandeur d'écran
+ 3. Peux-tu mettre chacune des images plus grandes comme la même proportion que le screen
+ 4. Le texte + l'image de Simon Beaudry au milieu de la page
+ 5. refait la barre de navigation selon ce screen
+ 6. La police pour tout le site est Inter
 
 
 ## 💡 Utilisation
