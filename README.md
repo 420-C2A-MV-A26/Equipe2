@@ -1,6 +1,5 @@
 # Equipe2 - L'entracte
-> Brève description de votre projet en une ou deux phrases (ex: Une application web de gestion de tâches collaborative construite avec React et Node.js).
-Un site qui présente la troupe de théâtre et qui vend des billets.
+Un site qui présente la troupe de théâtre et qui vend des billets construite avec une maquette Figma et Vs code.
 > 
 ![Aperçu du projet](./images/screenshot.png)
 
