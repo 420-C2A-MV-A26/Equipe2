@@ -39,6 +39,9 @@ On a utilisé Figma ,VScode et GitHub.
 
 ## ⚙️ Figma
 Pour le design, on s’est basé sur les couleurs déjà utilisées de la troupe de théâtre (sur leur compte Instagram). Donc, on est parties sur du vert et du noir. On voulait garder l’effet théâtral, ce qui explique notre page d’accueil. Aussi, on voulait garder l’esprit « fun » et créatif de la troupe. De ce fait, notre site représente bien l’image de cette troupe et l’on espère que ça donnera aux gens qui lisent notre site d’aller voir leurs spectacles.
+Couleur Header: 064037
+Couleur de fond: 006c5sc
+Couleur contrastante :5f91a
 
 ## 📦 IA
 
@@ -46,13 +49,17 @@ Pour le design, on s’est basé sur les couleurs déjà utilisées de la troupe
 
 ## 💡 Utilisation
 
-1. Ouvrez votre navigateur à l’adresse : 
-2. Connectez-vous avec les identifiants de test ou créez un nouveau compte.
+1. Page d’accueil est la page de présentation, première option sur la barre de menu dans le site web. Cliquer dessus afin de voir une présentation du site web et du contenu.
+2. Page sur le poids des fourmis, pièce de théâtre de David Paquet, cliqué dessus pour explorer la description de la pièce et autres informations pertinentes sur le sujet.
+3.  Page membres, cliquez dessus pour vous informer au sujet des membres de la troupe de théâtre.
+4.  Page à propos de nous, cliquée dessus pour trouver d’autres informations pertinentes.
+5.  Avant-dernière page carte, pour voir les coordonnées et adresses pour la pièce.
+6.  Cliquer sur Billets afin d’acheter un billet et s’informer sur le prix. 
 
 ---
 
 ## 🤝 Contributeurs
-Fait par: charlie Gervais, Sara Mor et Magalie Villeneuve
+Fait par: Charlie Gervais, Sara Mor et Magalie Villeneuve
 
 
 
