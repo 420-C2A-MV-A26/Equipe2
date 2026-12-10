@@ -1,7 +1,7 @@
 # Equipe2 - L'entracte
-Un site qui présente la troupe de théâtre et qui vend des billets construite avec une maquette Figma et Vs code.
+Un site qui présente la troupe de théâtre l'entracte du cégep Marie Victorin et qui vend ses billets. Il est construit avec une maquette Figma et Vs code.
 > 
-![Aperçu du projet](./images/screenshot.png)
+![Aperçu du projet](./Site Web Entracte Photo/Apercu)
 
 ---
 
@@ -25,6 +25,7 @@ Le site permet de faire connaitre la troupe de théâtre de Marie-Victorin. On y
 ---
 
 ## ✨ Fonctionnalités
+
 Sur le site, on peut voir les spectacles à venir de la troupe de théâtre. On peut aussi, voir les membres de la troupe, on peut voir où sont situés les spectacles et un endroit pour contacter la troupe de théâtre si vous voulez une information précise ou des questionnements.
 
 
