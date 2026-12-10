@@ -20,7 +20,7 @@ Un site qui présente la troupe de théâtre et qui vend des billets construite 
 
 ## 🚀 À propos du projet
 
-Faire connaitre la troupe de théâtre de Marie-Victorin, l’histoire de la troupe de théâtre, et ses membres. Aussi, augmenter les ventes de billets et la publicité du groupe.  
+Le site permet de faire connaitre la troupe de théâtre de Marie-Victorin. On y retrouve des informations sur l'histoire de la troupe, la pièce présentement à l'affiche, ses membres et l'emplacement du théâtre. De plus, on peut acheter nos billets directement sur le site. 
 
 ---
 
@@ -31,7 +31,7 @@ Sur le site, on peut voir les spectacles à venir de la troupe de théâtre. On 
 ---
 
 ## 🛠️ Technologies utilisées
-On a utilisé Figma ,VScode et GitHub. 
+On a utilisé Figma ,VScode avec Copilot et GitHub. 
 
 
 ---
@@ -43,32 +43,52 @@ Couleur de fond: 006c5sc
 Couleur contrastante :5f91a
 
 ## 📦 IA
-Mor Sara Prompts = Creer un site html a partir de ma maquette figma joint en mcp. Fait juste la page Membre. Creer un fichier css qui respecte les poilice, la couleur et les emplacements. Les images sont dans le dossier image.
+
+L'ia a été utilisé pour transformer nos maquettes Figma en fichiers Html et un fichier commun Css. 
+
+Mor Sara Prompts = Creer un site html a partir de ma maquette figma joint en mcp. Fait juste la page Le poids des fourmis. Creer un fichier css qui respecte les poilice, la couleur et les emplacements. Les images sont dans le dossier image.
 ****Dispose d’un menu contextuel
-Base toi sur les captures d'écrans.  il manque le premier texte. ajoute le comme dans les captures décran 
+Base toi sur les captures d'écrans.  il manque le premier texte. ajoute le comme dans les captures d'écran s
 
 Charlie Gervais Prompts=
-1-Creer un site html a partir de ma maquette figma joint en mcp. Fait juste la page Membre. Creer un fichier css qui respecte les poilice, la couleur et les emplacements. Les images sont dans le dossier image.
+1-Creer un site html a partir de ma maquette figma joint en mcp. Fait juste la page Billet et Carte. Crée un fichier css qui respecte les polices, la couleur et les emplacements. Les images sont dans le dossier image.
 2-il n'y a pas de page membre fait juste une page billet et ou on es situé
-3-dans le header il faut garder toute les noms des pages meme si elle ne sont pas présentes
+3-dans le header il faut garder toute les noms des pages même si elle ne sont pas présentes
 
  Magalie Villeneuve Prompt: 
  1. Créer un site html à partir de ma maquette figma joint en mcp. Fais juste la page Membre. Créer un fichier css qui respecte les polices, la couleur et les emplacements. Les images sont dans le dossier image.
- 2. Fait en sorte que les éléments s'ajustent à tout type de grandeur d'écran
- 3. Peux-tu mettre chacune des images plus grandes comme la même proportion que le screen
- 4. Le texte + l'image de Simon Beaudry au milieu de la page
- 5. refait la barre de navigation selon ce screen
- 6. La police pour tout le site est Inter
+2. Créer ces Frames Figma en Html. Crée un ficher Html pour chacune d'entre elle. Toute les photos sont dans le fichier Site Web Entracte Photo.
+3. Refait la page présentation selon cette capture d'écran. Respecte les couleurs, la police et les emplacement. Tu peux remplacer la photo de fond avec: rideau noir.
+4. Es ce que le cercle peut être plus transparent de 30%
+5. Es ce que la barre de navigation des toutes les autres page peut être remplacer par celle de la page de présentation.
+6. Refait la page le poids des fourmis selon ce screen. Copie la mise en page, le texte, l'emplacement, les couleurs.. les images sont dans le fichier site web entracte photo.
+7. Refait la page membres selon ce screen. Copie la mise en page, le texte, l'emplacement, les couleurs. Les images sont dans le fichier site web entracte photo.
+8. Modifie la grandeur des images
+9. Change la photo: Sarah et Shelby par ce sreen
+10. Change la photo: Groupe backstage Par: brandon
+11. Change la photo: interco par: eli
+12. change la photo: prod a cote du texte Manon moliere, par la photo:manon
+13. change la photo: prod par : reine marie
+14. change la photo danse 2 par win
+15. Tu peux grossir le texte de 60% sauf lui de la barre de navigation
+16. Change la page Carte pour qu'elle corresponde a la maquette figma et a ce screen. Faut que ce soit les même couleurs, police, emplacement. Toute les photos sont dans le fichier si web entracte photo. N'ajoute rien.
+17. faut que la barre de navigation soit la même que dans la page de présentation
+18. Fait la même chose pour la page membre
+19.  Change la page Carte pour qu'elle corresponde a la maquette figma et a ce screen. Faut que ce soit les mêmes couleurs, police, emplacement. Toute les photos sont dans le fichier si web entracte photo. N'ajoute rien.
+20.  Change la page Billet pour qu'elle corresponde a la maquette figma et a ce screen. Faut que ce soit les mêmes couleurs, police, emplacement. Toute les photos sont dans le fichier si web entracte photo. N'ajoute rien.
+21. Peux-tu faire que quand tu clique sur carte ça t'envoie sur google maps.
+
+
 
 
 ## 💡 Utilisation
 
 1. Page d’accueil est la page de présentation, première option sur la barre de menu dans le site web. Cliquer dessus afin de voir une présentation du site web et du contenu.
-2. Page sur le poids des fourmis, pièce de théâtre de David Paquet, cliqué dessus pour explorer la description de la pièce et autres informations pertinentes sur le sujet.
-3.  Page membres, cliquez dessus pour vous informer au sujet des membres de la troupe de théâtre.
-4.  Page à propos de nous, cliquée dessus pour trouver d’autres informations pertinentes.
-5.  Avant-dernière page carte, pour voir les coordonnées et adresses pour la pièce.
-6.  Cliquer sur Billets afin d’acheter un billet et s’informer sur le prix. 
+2. Page sur le poids des fourmis, pièce de théâtre de David Paquet, cliquez dessus pour explorer la description de la pièce et autres informations pertinentes sur le sujet.
+3.  Page membres, cliquez dessus pour vous informer au sujet des membres de la troupe de théâtre. 
+4.  Page à propos de nous, cliquez dessus pour trouver d’autres informations pertinentes.
+5.  Avant-dernière page carte, cliquez dessus pour voir les coordonnées et adresses pour la pièce. Cliquez sur la carte pour ouvrir une nouvelle page Google Map avec l'adresse du Cégep. 
+6.  Cliquer sur Billets afin d’acheter un billet et s’informer sur le prix, les dates et l'heure. 
 
 ---
 
